@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+header span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #ffd166;
+}
+
+main {
+    width: 90%;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.search-section {
+    background: white;
+    color: #222;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.search-section h2 {
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#message {
+    margin-top: 15px;
+    color: #d62828;
+}
+
+.weather-card {
+    margin-top: 25px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.weather-card h2 {
+    font-size: 30px;
+}
+
+.temperature {
+    font-size: 65px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+#condition {
+    color: #ffd166;
+    margin-bottom: 25px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.detail {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+}
+
+.detail h4 {
+    margin-bottom: 12px;
+}
+
+.detail p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#dayStatus {
+    margin-top: 20px;
+}
+
+.time {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #ddd;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+}
